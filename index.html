@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Law of Large Numbers Simulation</title>
+    
+    <link rel="stylesheet" href="lln_style.css">
+    
+</head>
+<body>
+
+    <header>
+        <h1>Law of Large Numbers (LLN) Simulation</h1>
+        <p>Visualizing the convergence of relative frequency to theoretical probability.</p>
+    </header>
+
+    <main>
+        <div class="controls-panel">
+            <h2>Parameters</h2>
+            <div class="params">
+                <p>Target Probability (p): <strong>0.5</strong></p>
+                <p>Total Trials (n): <strong>500</strong></p>
+                <p>Trajectories (m): <strong>50</strong></p>
+            </div>
+            
+            <button onclick="startSimulation()">Rerun Simulation</button>
+            
+            <div class="results">
+                <h3>Current Run Results:</h3>
+                <p id="average-result">Average Final Frequency (f(N)): Calculating...</p>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-title">Main Trajectory Chart: f(n) vs n</div>
+            <canvas id="mainChart" width="800" height="400"></canvas>
+            
+            <div class="histogram-wrapper">
+                <div class="chart-title">f(N) Distribution (Histogram)</div>
+                <canvas id="histogram" width="200" height="400"></canvas>
+            </div>
+        </div>
+    </main>
+    
+    <section id="js-code-display">
+        <h2>JavaScript Code (`lln_script.js`)</h2>
+        <pre id="script-output" class="code-box">Loading code...</pre>
+    </section>
+
+    <script src="lln_script.js"></script>
+
+</body>
+</html>
